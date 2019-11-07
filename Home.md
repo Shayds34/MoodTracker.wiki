@@ -1,4 +1,7 @@
 # MoodTracker
+
+![banner](https://i.goopics.net/pk3vq.png)
+
 ## I. Introduction
 ### I.1 Objet
   Ce document décrit les fonctionnalités pour la mise en œuvre d’une application mobile pour le Ministère du Bonheur et de la Bonne Humeur, créé pour l’occasion par
@@ -16,6 +19,8 @@ commentaire afin de décrire les raisons de sa bonne ou mauvaise humeur.
   L’application démarre sur son écran d’accueil qui est une humeur joyeuse. Symbolisée par le
 smiley « :) » au format d’une image sur un fond vert clair.
 
+![smiley](https://i.goopics.net/xXNm4.png)
+
   Le choix de l’humeur se fait en faisant glisser le doigt sur l’écran : de bas en haut pour l’humeur
 joyeuse suivante et de haut en bas pour l’humeur précédente, de moins en moins joyeuse.
 
@@ -25,6 +30,8 @@ joyeuse suivante et de haut en bas pour l’humeur précédente, de moins en moi
   Le bouton de gauche propose à l’utilisateur de poster un commentaire sur l’humeur qu’il choisit.
 Ce commentaire sera enregistré s’il est associé avec la dernière humeur choisie lors du passage
 au jour suivant.
+
+![comment](https://i.goopics.net/vGb1o.png)
 
 ### II.3 Historique
   Le bouton de droite permet d’afficher l’historique des humeurs des sept derniers jours, classées
